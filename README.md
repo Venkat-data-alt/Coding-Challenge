@@ -1,47 +1,32 @@
-# Day 01 - Online Retail Sales Analysis (Excel)
+# Day 01 - Online Retail Sales Analysis
 
-## Challenge Overview
+## 1. Challenge Overview
 
-As a Junior Data Analyst, I was provided with transaction-level sales data from an online retail company. The objective was to understand the dataset, organise the workbook, calculate key business measures using Excel formulas, and identify useful business insights for management review.
-
----
-
-## Dataset Information
-
-The dataset contains sales transactions with the following fields:
-
-- Order ID
-- Order Date
-- Region
-- Product
-- Category
-- Units Sold
-- Unit Price (INR)
-- Discount Rate
-
-Each row represents a single sales transaction.
+As part of the 50-Day Data Analyst Challenge, I analysed transaction-level sales data provided by an online retail company. The objective was to understand the dataset, organise the workbook, calculate business metrics using Excel formulas, and generate insights that could support management decision-making.
 
 ---
 
-## Tasks Completed
+## 2. Approach
 
 ### Data Understanding
-- Identified records and fields
-- Classified data types
-- Reviewed the data dictionary
-- Understood the purpose of each field
+- Reviewed the Data Dictionary to understand each field.
+- Identified data types including text, date, number, currency, and percentage fields.
+- Confirmed that each row represents a single sales transaction.
 
 ### Workbook Organisation
-- Preserved the original Raw_Sales worksheet
-- Created a separate Analysis worksheet
-- Converted data into an Excel Table
-- Applied appropriate formatting
-- Used sorting and filtering for inspection
+- Preserved the original Raw_Sales worksheet.
+- Created a separate Analysis worksheet.
+- Converted the dataset into an Excel Table named **Sales**.
+- Applied appropriate formatting for dates, currency, percentages, and numbers.
+- Used sorting and filtering to inspect records.
 
-### Business Measures Created
+### Business Calculations
+Created the following calculated fields:
 - Gross Sales
 - Discount Amount
 - Net Sales
+
+Calculated KPI metrics:
 - Total Units Sold
 - Total Gross Sales
 - Total Discount Amount
@@ -50,15 +35,62 @@ Each row represents a single sales transaction.
 - Highest Net Sales Order
 - Lowest Net Sales Order
 
-### Analysis Performed
-- Region-wise Net Sales Analysis
-- Product-wise Net Sales Analysis
-- Category-wise Net Sales Analysis
-- Discount Impact Analysis
+### Business Analysis
+Performed analysis using Pivot Tables to evaluate:
+- Net Sales by Region
+- Net Sales by Product
+- Net Sales by Category
+- Impact of Discounts on Sales
 
 ---
 
-## Excel Functions Used
+## 3. Key Findings
+
+### Finding 1
+The analysis identified the region contributing the highest total net sales, indicating the company's strongest-performing market.
+
+### Finding 2
+Product-level analysis revealed the product generating the highest revenue contribution.
+
+### Finding 3
+Category analysis showed which product category contributed the largest share of overall net sales.
+
+### Finding 4
+Discount analysis demonstrated that discounts directly affect net sales and should be monitored carefully to ensure revenue growth is not negatively impacted.
+
+---
+
+## 4. Recommendations
+
+- Focus sales and marketing efforts on the highest-performing products and regions.
+- Review discount strategies regularly to maintain a balance between customer attraction and revenue generation.
+- Continue monitoring category performance to identify additional growth opportunities.
+- Use periodic sales analysis to support business decision-making.
+
+Before making a final business recommendation, additional information such as profit margins, customer segments, and repeat purchase behaviour would be valuable.
+
+---
+
+## 5. Assumptions
+
+- The dataset provided is complete and accurate.
+- Each Order_ID represents a unique sales transaction.
+- Analysis was performed using only the available sales data.
+- Profitability information was not provided.
+- Customer demographic and behavioural data were not available for analysis.
+
+---
+
+## 6. Tools Used
+
+- Microsoft Excel
+- Excel Tables
+- Excel Formulas
+- Sorting and Filtering
+- Pivot Tables
+- Business Analysis Techniques
+
+### Excel Functions Used
 
 ```excel
 SUM()
@@ -67,3 +99,31 @@ MAX()
 MIN()
 PRODUCT()
 XLOOKUP()
+```
+
+---
+
+## Project Files
+
+```text
+Day01_Analysis.xlsx
+README.md
+```
+
+---
+
+## Author
+
+**Venkataramana Machika**
+
+Aspiring Data Analyst
+
+Skills:
+- Excel
+- SQL
+- Power BI
+- Python (Learning)
+
+#50DayDataAnalystChallenge
+#Excel
+#DataAnalytics
