@@ -1,8 +1,8 @@
-# Day 01 - Online Retail Sales Analysis
+# Online Retail Sales Analysis
 
 ## 1. Challenge Overview
 
-As part of the 50-Day Data Analyst Challenge, I analysed transaction-level sales data provided by an online retail company. The objective was to understand the dataset, organise the workbook, calculate business metrics using Excel formulas, and generate insights that could support management decision-making.
+I analysed transaction-level sales data provided by an online retail company. The objective was to understand the dataset, organise the workbook, calculate business metrics using Excel formulas, and generate insights that could support management decision-making.
 
 ---
 
@@ -103,27 +103,3 @@ XLOOKUP()
 
 ---
 
-## Project Files
-
-```text
-Day01_Analysis.xlsx
-README.md
-```
-
----
-
-## Author
-
-**Venkataramana Machika**
-
-Aspiring Data Analyst
-
-Skills:
-- Excel
-- SQL
-- Power BI
-- Python (Learning)
-
-#50DayDataAnalystChallenge
-#Excel
-#DataAnalytics
